@@ -1,0 +1,88 @@
+.verification-factor {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f9fafb;
+  border-radius: 8px;
+  border-left: 4px solid #e5e7eb;
+}
+
+.factor-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+  min-width: 80px;
+}
+
+.factor-pass {
+  background: #d1fae5;
+  color: #065f46;
+  border-left: 4px solid #10b981;
+}
+
+.factor-warning {
+  background: #fef3c7;
+  color: #92400e;
+  border-left: 4px solid #f59e0b;
+}
+
+.factor-fail {
+  background: #fee2e2;
+  color: #991b1b;
+  border-left: 4px solid #ef4444;
+}
+
+.factor-unknown {
+  background: #f3f4f6;
+  color: #6b7280;
+  border-left: 4px solid #9ca3af;
+}
+
+.factor-status-icon {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.factor-status-label {
+  font-size: 0.75rem;
+}
+
+.factor-content {
+  flex: 1;
+}
+
+.factor-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.factor-detail {
+  font-size: 0.9375rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .verification-factor {
+    flex-direction: column;
+  }
+
+  .factor-status {
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+  }
+}
+

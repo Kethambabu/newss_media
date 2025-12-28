@@ -1,0 +1,22 @@
+.breaking-news-alert-manager {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.breaking-news-alert-wrapper {
+  position: absolute;
+  right: 20px;
+  pointer-events: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .breaking-news-alert-wrapper {
+    right: 10px;
+    left: 10px;
+  }
+}
+

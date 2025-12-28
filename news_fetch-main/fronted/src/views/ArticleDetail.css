@@ -1,0 +1,19 @@
+.article-detail-page {
+  width: 100%;
+}
+
+.article-detail-page-error {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.article-detail-page-error button {
+  margin-top: 1rem;
+  padding: 0.75rem 2rem;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}

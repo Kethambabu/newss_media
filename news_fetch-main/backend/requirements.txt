@@ -1,0 +1,45 @@
+# FastAPI and Server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy>=2.0.45
+mysql-connector-python==8.2.0
+pymysql==1.1.0
+
+# AutoGen Framework
+pyautogen==0.10.0
+
+# Vector Database
+pinecone-client==3.2.2
+
+# LLM and API Clients
+openai>=1.12.0,<2.0.0
+httpx>=0.26.0,<1.0.0
+aiohttp>=3.12.0,<4.0.0
+
+# Data Validation
+pydantic>=2.10.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Logging
+python-json-logger==2.0.7
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2024.1
+
+# Background Tasks (Optional - for future use)
+apscheduler==3.10.4
+
+# WebSocket Support
+websockets==12.0
+
+# Testing (Development)
+pytest==7.4.4
+pytest-asyncio==0.23.3
+
